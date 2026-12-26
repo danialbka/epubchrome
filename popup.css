@@ -54,69 +54,15 @@ h1 {
   line-height: 1.4;
 }
 
-.field {
-  display: grid;
-  gap: 6px;
-}
-
-.field-label {
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-}
-
-input,
-button {
-  border: 1px solid var(--accent-strong);
-  border-radius: 0;
-  font: inherit;
-}
-
-input {
-  width: 100%;
-  padding: 10px 12px;
-  font-size: 13px;
-  color: var(--text);
-  background: #ffffff;
-}
-
-input:focus,
 button:focus-visible {
   outline: none;
   border-color: #000000;
 }
 
-.connection-card {
-  display: grid;
-  gap: 4px;
-  padding: 12px;
-  border: 1px solid var(--border);
-  background: #ffffff;
-}
-
-.connection-state {
-  margin: 0;
-  font-size: 13px;
-  font-weight: 700;
-}
-
-.connection-meta {
-  margin: 0;
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.button-row {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
-}
-
 button {
   width: 100%;
+  border: 1px solid var(--accent-strong);
+  border-radius: 0;
   padding: 12px 16px;
   font: inherit;
   font-size: 15px;
@@ -135,16 +81,6 @@ button:disabled {
 button:hover:not(:disabled),
 button:focus-visible {
   background: #333333;
-}
-
-button.secondary {
-  color: var(--text);
-  background: transparent;
-}
-
-button.secondary:hover:not(:disabled),
-button.secondary:focus-visible {
-  background: #dfddd7;
 }
 
 .status-block {
@@ -166,15 +102,14 @@ button.secondary:focus-visible {
   color: #8b1e17;
 }
 
-.status-link {
-  justify-self: start;
-  display: inline-block;
-  color: var(--text);
-  font-size: 12px;
-  font-weight: 700;
-  text-decoration: underline;
+.privacy-note {
+  display: grid;
+  gap: 5px;
+  border-top: 1px solid #d7d4cc;
+  padding-top: 9px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.4;
 }
-
-.status-link[hidden] {
-  display: none;
-}
+.privacy-note a { color: var(--accent); text-decoration: underline; width: fit-content; }
+.privacy-note a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }

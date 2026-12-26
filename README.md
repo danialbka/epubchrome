@@ -1,49 +1,23 @@
-# epubchrome
+# Page to EPUB
 
-Minimal Chrome extension that converts the current web page into a local `.epub` file.
+A Chrome extension that converts an article or web page into an EPUB file for offline reading. Conversion is local; no account or EPUBly cloud upload is required or offered.
 
-## What it does
+## Features
+- One-click conversion from the selected tab.
+- Article extraction using the bundled Defuddle library.
+- EPUB section structure, table of contents and images when available.
+- EPUB downloaded directly to your device.
 
-- extracts the main article-like content from the active tab
-- removes common navigation, ads, forms, and boilerplate
-- packages the cleaned content into a basic EPUB 3 file
-- downloads the result with Chrome's built-in downloads API
+## Use
+1. Open an ordinary HTTP or HTTPS web page that you are permitted to save.
+2. Click the Page to EPUB icon.
+3. Select **Download EPUB** and choose where to save it.
 
-## Extraction approach
+## Load from source
+In Chrome, open `chrome://extensions`, enable Developer mode, select **Load unpacked**, and choose this directory. Chrome internal pages and some protected websites cannot be converted. Image embedding is best-effort.
 
-- the extension now uses the browser build of `defuddle` for article extraction
-- EPUB section splitting still happens locally in this project after extraction
-- this is closer to how Obsidian Web Clipper gets a cleaner article body than a simple DOM scoring heuristic
+## Privacy and support
+[Privacy policy](PRIVACY.md). For support, use the repository's Issues page or the contact listed in the privacy policy.
 
 ## Credits
-
-- this project was informed by the extraction approach used in [Obsidian Web Clipper](https://github.com/obsidianmd/obsidian-clipper)
-- Obsidian Web Clipper is released under the MIT License
-- this extension vendors the browser build of [`defuddle`](https://github.com/kepano/defuddle), the MIT-licensed extraction library used by Obsidian Web Clipper
-- no Obsidian Web Clipper source files are copied into this repository; the EPUB-specific logic in this project is original to `epubchrome`
-
-## License note
-
-- please review the upstream MIT-licensed projects if you redistribute or modify this extension:
-- Obsidian Web Clipper: https://github.com/obsidianmd/obsidian-clipper/blob/master/LICENSE
-- defuddle: https://github.com/kepano/defuddle/blob/main/LICENSE
-
-## Load it in Chrome
-
-1. Open `chrome://extensions`
-2. Enable **Developer mode**
-3. Click **Load unpacked**
-4. Select `G:\epubchrome`
-
-## Use it
-
-1. Open a normal `http` or `https` web page
-2. Click the extension icon
-3. Click **Convert current page**
-4. Save the generated `.epub`
-
-## Notes
-
-- this is a simple MVP, but extraction is now powered by `defuddle`
-- image embedding is best-effort and skips unsupported formats like WebP or AVIF
-- Chrome internal pages, extension pages, PDFs, and some protected sites cannot be converted
+The extension bundles the MIT-licensed browser build of [Defuddle](https://github.com/kepano/defuddle). Article extraction was informed by the [Obsidian Web Clipper](https://github.com/obsidianmd/obsidian-clipper), which is MIT-licensed. No Obsidian Web Clipper source files are copied here.

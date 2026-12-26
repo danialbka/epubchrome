@@ -11,21 +11,15 @@
       <p class="eyebrow">Chrome Extension</p>
       <h1>Page to EPUB</h1>
       <p id="pageTitle" class="page-title">Current tab</p>
-      <div id="connectionCard" class="connection-card">
-        <p id="connectionState" class="connection-state">Not connected</p>
-        <p id="connectionMeta" class="connection-meta">Connect EPUBChrome to upload directly into your library.</p>
-      </div>
-      <div class="button-row">
-        <button id="connectButton" type="button">Connect to EPUBly</button>
-        <button id="uploadButton" type="button">Upload to EPUBly</button>
-      </div>
-      <button id="disconnectButton" type="button" class="secondary">Disconnect EPUBly</button>
-      <button id="convertButton" type="button" class="secondary">Download EPUB</button>
+      <button id="convertButton" type="button">Download EPUB</button>
       <div class="status-block" aria-live="polite">
         <p id="status" class="status"></p>
-        <a id="statusLink" class="status-link" href="#" target="_blank" rel="noreferrer noopener" hidden>Open library</a>
       </div>
+      <footer class="privacy-note">
+        <span>Local EPUB export · No account required</span>
+        <a href="https://github.com/danialbka/epubchrome/blob/main/PRIVACY.md" target="_blank" rel="noopener noreferrer">Privacy policy</a>
+      </footer>
     </main>
     <script src="popup.js"></script>
   </body>
-  </html>
+</html>
